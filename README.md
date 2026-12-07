@@ -4,7 +4,7 @@
 
 Pre-built AI workflows for ESG teams, powered by live, verified data from [KEY ESG](https://www.keyesg.com) via the [Model Context Protocol (MCP)](https://modelcontextprotocol.io). Each skill teaches your AI assistant a complete ESG workflow — which tools to call, in what order, what to verify, and how to present the result — so you get a finished deliverable instead of prompting step by step.
 
-Every answer is grounded in the data your organisation has already collected and verified in KEY ESG. The connector is read-only: your AI assistant can query and summarise, never change, your records.
+Every answer is grounded in the data your organisation has already collected and verified in KEY ESG. Some skills also [work on their own](#work-on-their-own), from your own documents. The connector is read-only: your AI assistant can query and summarise, never change, your records.
 
 Skills follow the open [Agent Skills format](https://agentskills.io/specification) and work with Claude (claude.ai, Desktop, Code), ChatGPT, Cursor, Mistral, and any other assistant that supports skills.
 
@@ -46,6 +46,15 @@ For chat assistants (claude.ai, ChatGPT, Le Chat), see [Installing a skill](#ins
 | [ESG Reporting Brief](skills/esg-reporting-brief/SKILL.md) | Draft board packs, investor updates, or annual report sections — with a mandatory data-transparency section that flags every gap. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/esg-reporting-brief.zip) |
 | [ESG Commitment Gap Analysis](skills/esg-commitment-gap-analysis/SKILL.md) | Surface off-track targets, commitments with no action plan behind them, and targets that can't be assessed because data is missing. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/esg-commitment-gap-analysis.zip) |
 | [Metric Breakdown Analysis](skills/metric-breakdown-analysis/SKILL.md)     | Break a metric down over time (monthly/quarterly) or across entities, or portfolio companies, reconciling each split against the yearly total. |
+
+### Work on their own
+
+These skills need no KEY ESG account or connector. They work from your own documents and files.
+
+| Skill | What it does | |
+| --- | --- | --- |
+| [ESG Draft Check](skills/esg-disclosure-sieve-standalone/SKILL.md) | Check an ESG draft before it goes out: every claim is traced to your own documents, overstatements are corrected, and anything unsupported is flagged for review. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/esg-disclosure-sieve-standalone.zip) |
+| [LP Questionnaire Season](skills/lp-questionnaire-responder-standalone/SKILL.md) | Map each LP's questions to your own data points once, fill them from your approved figures and text, and keep the answers for next season. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/lp-questionnaire-responder-standalone.zip) |
 
 The **ZIP** links are ready-to-upload skill packages for chat assistants — rebuilt automatically from [the latest release](https://github.com/key-esg/ai-skills/releases/latest) whenever a skill changes.
 
