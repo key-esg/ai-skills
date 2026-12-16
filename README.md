@@ -55,6 +55,7 @@ These skills need no KEY ESG account or connector. They work from your own docum
 | --- | --- | --- |
 | [ESG Draft Check](skills/esg-disclosure-sieve-standalone/SKILL.md) | Check an ESG draft before it goes out: every claim is traced to your own documents, overstatements are corrected, and anything unsupported is flagged for review. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/esg-disclosure-sieve-standalone.zip) |
 | [LP Questionnaire Season](skills/lp-questionnaire-responder-standalone/SKILL.md) | Map each LP's questions to your own data points once, fill them from your approved figures and text, and keep the answers for next season. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/lp-questionnaire-responder-standalone.zip) |
+| [Investor DDQ](skills/ddq-responder-standalone/SKILL.md) | Draft answers to an investor due diligence questionnaire from your published reports, updated for what has changed since, with every figure cited and gaps marked. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/ddq-responder-standalone.zip) |
 
 The **ZIP** links are ready-to-upload skill packages for chat assistants — rebuilt automatically from [the latest release](https://github.com/key-esg/ai-skills/releases/latest) whenever a skill changes.
 
