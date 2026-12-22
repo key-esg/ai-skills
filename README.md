@@ -38,6 +38,7 @@ For chat assistants (claude.ai, ChatGPT, Le Chat), see [Installing a skill](#ins
 | --- | --- | --- |
 | [ESG Questionnaire](skills/esg-questionnaire/SKILL.md) | Complete customer, lender, or regulatory ESG questionnaires from your own organisation's live data. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/esg-questionnaire.zip) |
 | [Carbon Data Audit](skills/carbon-data-audit/SKILL.md) | Audit the activity data behind your footprint — find sites and months with missing entries, outlier quantities, and possible duplicates before the numbers go into a report. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/carbon-data-audit.zip) |
+| [CSRD Data Audit](skills/csrd-data-audit/SKILL.md) | Check your CSRD data before you file or share it: find totals that do not add up, targets set against the wrong metric, and claims your data does not support. | [ZIP](https://github.com/key-esg/ai-skills/releases/latest/download/csrd-data-audit.zip) |
 
 ### For both
 
